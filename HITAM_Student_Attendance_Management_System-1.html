@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>HITAM Student Attendance Management System</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;font-family:Arial,sans-serif}body{background:#f4f7fb;color:#172033}
+.sidebar{position:fixed;width:240px;height:100vh;background:#073b75;color:white;padding:25px 15px}.logo{font-size:21px;font-weight:bold;margin:0 10px 25px}.logo span{color:#ffc107}.sidebar a{display:block;color:white;text-decoration:none;padding:13px;margin:5px 0;border-radius:8px}.sidebar a:hover,.sidebar a.active{background:#0a5da8}
+.main{margin-left:240px}.top{background:white;padding:18px 30px;display:flex;justify-content:space-between;box-shadow:0 2px 10px #0001}.content{padding:30px}.welcome{background:linear-gradient(135deg,#073b75,#0878c9);color:white;padding:28px;border-radius:15px;margin-bottom:25px}.welcome h1{margin-bottom:8px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-bottom:25px}.card,.section{background:white;padding:22px;border-radius:13px;box-shadow:0 4px 18px #0001}.card h4{color:#667085}.num{font-size:28px;font-weight:bold;color:#073b75;margin-top:8px}.green{color:#159447}.red{color:#d92d20}
+.section{margin-bottom:25px}.head{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}button{background:#073b75;color:white;border:0;padding:10px 16px;border-radius:7px;cursor:pointer}table{width:100%;border-collapse:collapse}th,td{padding:13px;text-align:left;border-bottom:1px solid #eee}th{background:#eef3f8}.badge{padding:5px 10px;border-radius:15px;font-size:12px;font-weight:bold;background:#dcfce7;color:#15803d}.warning{background:#fef3c7;color:#a16207}.bar{height:9px;background:#e5e7eb;border-radius:20px;margin-top:7px}.bar span{display:block;height:100%;background:#0878c9;border-radius:20px}
+footer{text-align:center;color:#667085;padding:20px}@media(max-width:850px){.cards{grid-template-columns:repeat(2,1fr)}}@media(max-width:650px){.sidebar{position:static;width:100%;height:auto}.sidebar a{display:inline-block}.main{margin-left:0}.cards{grid-template-columns:1fr}.top{font-size:13px}.content{padding:15px}table{font-size:12px}}
+</style>
+</head>
+<body>
+<aside class="sidebar">
+<div class="logo">🎓 HITAM <span>AMS</span></div>
+<a class="active" href="#dashboard">🏠 Dashboard</a><a href="#attendance">📊 Attendance</a><a href="#subjects">📚 Subjects</a><a href="#timetable">🕒 Timetable</a><a href="#profile">👤 Profile</a>
+</aside>
+<main class="main">
+<header class="top"><h2>Student Attendance Management</h2><b>M. Sai Vignesh | CSE (AI/ML)</b></header>
+<div class="content" id="dashboard">
+<section class="welcome"><h1>Welcome to HITAM Attendance Portal 👋</h1><p>Track your attendance, subjects and academic status.</p></section>
+<div class="cards">
+<div class="card">📅<h4>Overall Attendance</h4><div class="num green">86%</div></div>
+<div class="card">✅<h4>Present Classes</h4><div class="num">78</div></div>
+<div class="card">❌<h4>Absent Classes</h4><div class="num red">12</div></div>
+<div class="card">📚<h4>Total Subjects</h4><div class="num">6</div></div>
+</div>
+<section class="section" id="attendance"><div class="head"><h2>Attendance Overview</h2><button onclick="mark()">Mark Today's Attendance</button></div>
+<table><tr><th>Subject</th><th>Held</th><th>Present</th><th>Attendance</th><th>Status</th></tr>
+<tr><td>Data Structures</td><td>42</td><td>38</td><td>90%</td><td><span class="badge">Good</span></td></tr>
+<tr><td>DBMS</td><td>40</td><td>34</td><td>85%</td><td><span class="badge">Good</span></td></tr>
+<tr><td>Java Programming</td><td>38</td><td>30</td><td>79%</td><td><span class="badge warning">Warning</span></td></tr>
+<tr><td>AI & Machine Learning</td><td>36</td><td>33</td><td>92%</td><td><span class="badge">Excellent</span></td></tr>
+</table></section>
+<section class="section" id="subjects"><h2>Subject Attendance</h2><br>
+<p>Data Structures — 90%</p><div class="bar"><span style="width:90%"></span></div><br>
+<p>DBMS — 85%</p><div class="bar"><span style="width:85%"></span></div><br>
+<p>Java Programming — 79%</p><div class="bar"><span style="width:79%"></span></div><br>
+<p>AI & ML — 92%</p><div class="bar"><span style="width:92%"></span></div></section>
+<section class="section" id="timetable"><h2>Today's Timetable</h2><br>
+<table><tr><th>Time</th><th>Subject</th><th>Room</th></tr><tr><td>09:00 AM</td><td>Data Structures</td><td>Lab 2</td></tr><tr><td>10:00 AM</td><td>DBMS</td><td>Room 204</td></tr><tr><td>11:15 AM</td><td>Java Programming</td><td>Room 301</td></tr><tr><td>01:30 PM</td><td>AI & ML</td><td>Lab 1</td></tr></table></section>
+<section class="section" id="profile"><h2>Student Profile</h2><br><p><b>Name:</b> M. Sai Vignesh</p><p><b>Roll No:</b> 25E51A6696</p><p><b>Branch:</b> CSE (AI/ML)</p><p><b>College:</b> Hyderabad Institute of Technology and Management (HITAM)</p></section>
+<footer>HITAM Student Attendance Management System<br>Hyderabad Institute of Technology and Management</footer>
+</div></main>
+<script>function mark(){alert("Attendance request submitted successfully!\nStatus: Present");}</script>
+</body></html>
